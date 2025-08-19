@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: radial-gradient(#fff8dc, #ffb90f);
+  height: 100vh;
+  overflow: hidden;
+}
+h1 {
+  margin: 10px 0 5px;
+}
+canvas {
+  background: linear-gradient(#87ceeb, #e0ffff);
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.25);
+  cursor: crosshair;
+}
